@@ -1,0 +1,9 @@
+pillow  
+pypdf
+argparse
+re
+sys
+pathlib
+typing
+PIL
+pypdf
